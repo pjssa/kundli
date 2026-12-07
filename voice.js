@@ -6,7 +6,7 @@ export const canListen = !!SR;
 export const canSpeak = 'speechSynthesis' in window;
 
 // Reading language code -> BCP-47. Hinglish is Latin script, so an Indian English voice reads it best.
-const BCP = { en: 'en-IN', hinglish: 'en-IN', hi: 'hi-IN', gu: 'gu-IN', mr: 'mr-IN', bn: 'bn-IN', ta: 'ta-IN', te: 'te-IN', kn: 'kn-IN', ml: 'ml-IN', pa: 'pa-IN', ur: 'ur-PK' };
+const BCP = { en: 'en-IN', hinglish: 'en-IN', hi: 'hi-IN', gu: 'gu-IN', mr: 'mr-IN', bn: 'bn-IN', ta: 'ta-IN', te: 'te-IN', kn: 'kn-IN', ml: 'ml-IN', pa: 'pa-IN', ur: 'ur-PK', es: 'es-ES', fr: 'fr-FR', de: 'de-DE', pt: 'pt-BR', it: 'it-IT', ru: 'ru-RU', ar: 'ar-SA', zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', id: 'id-ID', tr: 'tr-TR' };
 export const bcp = (code) => BCP[code] || 'en-IN';
 
 // Browsers expose no gender, so the female voices are recognised by name (Android/Google ones are female by default).
@@ -42,7 +42,7 @@ export const setAutoRead = (on) => { try { localStorage.setItem(AUTO_KEY, on ? '
 
 // Chrome cuts a long utterance off after ~15 s, so the answer is spoken a sentence group at a time.
 function chunks(text, max = 160) {
-  const parts = text.match(/[^.!?।\n]+[.!?।]*/g) || [text];
+  const parts = text.match(/[^.!?।。！？؟\n]+[.!?।。！？؟]*/g) || [text];
   const out = [];
   let cur = '';
   for (const p of parts) { if ((cur + p).length > max && cur) { out.push(cur.trim()); cur = p; } else cur += p; }
