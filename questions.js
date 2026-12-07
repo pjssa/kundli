@@ -56,6 +56,12 @@ export const QUESTION_TOPICS = [
     'Will I travel for pilgrimage?', 'Is a long journey good for me this year?', 'Will I get an overseas job offer?', 'Is it a good time to invest abroad?',
     'Will I move to another city soon?', 'Will my child settle abroad?', 'Will my business grow with foreign clients?'],
   ],
+  ['Dreams', [
+    'What does it mean if I dream of snakes?', 'I keep seeing the same dream again and again, what does it mean?', 'What does it mean to see a deceased relative in a dream?', 'What does a dream of falling mean?',
+    'What does it mean to dream of water or a flood?', 'What does a dream of being chased mean?', 'What does it mean to dream of money or gold?', 'What does a dream about my teeth falling out mean?',
+    'What does it mean to see a god or goddess in a dream?', 'What does it mean to dream of fire?', 'Which dreams are considered good signs?', 'Does a dream seen in the early morning really come true?',
+    'What does a dream about a wedding mean?', 'Why am I getting so many bad dreams these days?', 'What does it mean to dream of flying?'],
+  ],
   ['Remedies and spiritual life', [
     'What remedies will help me the most right now?', 'Which gemstone suits me?', 'Which mantra should I chant?', 'Which day should I fast on?',
     'Which deity should I worship?', 'Is there any dosha in my chart?', 'Am I going through Sade Sati?', 'What does my current dasha mean for me?',
